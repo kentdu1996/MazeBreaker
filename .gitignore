@@ -1,0 +1,36 @@
+# Python
+.venv/
+.venv-browser/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Runtime-generated demo data (seed_tasks.json is kept)
+backend/data/tasks.json
+backend/data/runs.json
+backend/data/capsules.json
+backend/data/guidance.json
+backend/data/benchmarks.json
+backend/data/corrections.json
+backend/data/evomap_store.json
+backend/data/traces/
+
+# Secrets / env
+.env
+.env.*
+*.key
+.secrets/
+
+# git working dir (workaround for macOS .git protection)
+.gitwork/
+
+# OS / editor
+.DS_Store
+.trae/
+.trae-cn/
